@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-playfair), ui-serif, Georgia, serif;
+
+  --color-background: oklch(0.985 0.002 247);
+  --color-foreground: oklch(0.205 0.02 264);
+  --color-card: oklch(1 0 0);
+  --color-card-foreground: oklch(0.205 0.02 264);
+  --color-popover: oklch(1 0 0);
+  --color-popover-foreground: oklch(0.205 0.02 264);
+  --color-primary: oklch(0.432 0.108 162);
+  --color-primary-foreground: oklch(0.985 0.002 247);
+  --color-secondary: oklch(0.965 0.005 264);
+  --color-secondary-foreground: oklch(0.205 0.02 264);
+  --color-muted: oklch(0.965 0.005 264);
+  --color-muted-foreground: oklch(0.556 0.02 264);
+  --color-accent: oklch(0.646 0.145 52);
+  --color-accent-foreground: oklch(0.205 0.02 264);
+  --color-border: oklch(0.922 0.005 264);
+  --color-input: oklch(0.922 0.005 264);
+  --color-ring: oklch(0.432 0.108 162);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+.dark {
+  --color-background: oklch(0.205 0.02 264);
+  --color-foreground: oklch(0.985 0.002 247);
+  --color-card: oklch(0.265 0.02 264);
+  --color-card-foreground: oklch(0.985 0.002 247);
+  --color-popover: oklch(0.265 0.02 264);
+  --color-popover-foreground: oklch(0.985 0.002 247);
+  --color-primary: oklch(0.532 0.128 162);
+  --color-primary-foreground: oklch(0.205 0.02 264);
+  --color-secondary: oklch(0.325 0.02 264);
+  --color-secondary-foreground: oklch(0.985 0.002 247);
+  --color-muted: oklch(0.325 0.02 264);
+  --color-muted-foreground: oklch(0.708 0.02 264);
+  --color-accent: oklch(0.746 0.165 52);
+  --color-accent-foreground: oklch(0.205 0.02 264);
+  --color-border: oklch(0.385 0.02 264);
+  --color-input: oklch(0.385 0.02 264);
+  --color-ring: oklch(0.532 0.128 162);
+}
